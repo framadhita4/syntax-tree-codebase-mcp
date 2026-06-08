@@ -1,0 +1,9 @@
+onlyBuiltDependencies:
+  - esbuild
+  - onnxruntime-node
+  - protobufjs
+  - sharp
+  - tree-sitter
+  - tree-sitter-javascript
+  - tree-sitter-rust
+  - tree-sitter-typescript
